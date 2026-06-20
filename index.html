@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You 🌸</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="floating-cat cat1">🐱</div>
+    <div class="floating-cat cat2">🐾</div>
+    <div class="floating-cat cat3">🐈</div>
+    <div class="floating-cat cat4">✨</div>
+
+    <div id="screen1" class="screen active">
+        <h1>I made something for you...</h1>
+        <button id="btnWhat" class="action-btn">[what?] 👀</button>
+    </div>
+
+    <div id="screen2" class="screen hidden">
+        <h1>Do you wanna see it?</h1>
+        <div class="button-group">
+            <button id="btnYes" class="action-btn">Yes! ✨</button>
+            <button id="btnNo" class="action-btn alt-btn">No</button>
+        </div>
+    </div>
+
+    <div id="screen3" class="screen hidden">
+        <h1>Are you ready for a surprise? 🎁</h1>
+        <button id="btnReady" class="action-btn">I'm ready! 💖</button>
+    </div>
+
+    <div id="mainContent" class="screen hidden">
+        <header>
+            <h1>To My HG 💖</h1>
+            <p>A little corner of the internet just for us.</p>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>Our Twin Trend 👯‍♀️</h2>
+                <video controls class="media-box">
+                    <source src="trend.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </section>
+
+            <section class="card gallery">
+                <h2>My favourite person💖 📸</h2>
+                <div class="photo-container">
+                    <img src="pic1.png" alt="cutiieeeeeeee" class="media-box rotate-left">
+                    <img src="pic2.png" alt="prittiest girl ive ever seen!" class="media-box rotate-right">
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>That One Time... 🎬</h2>
+                <video controls class="media-box">
+                    <source src="video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </section>
+
+            <section class="card">
+                <h2>Words For You 💌</h2>
+                <p>I wrote you a little something...</p>
+                <button id="openLetterBtn" class="action-btn">Read the Letter 🎀</button>
+                
+                <div id="letterContent" class="hidden-letter">
+                    <p>Dear Chhuden ,</p>
+                    <p>You mean the absolute world to me. I wanted to make something special to remind you of all the good times we've had. Even when things get heavy, knowing we have this bond makes it all lighter.</p>
+                    <p>Thank you for being you!</p>
+                    <p>Yours,<br>Nipun</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
